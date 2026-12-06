@@ -1,0 +1,392 @@
+[
+ {
+  "video": "01-ai-training-platforms",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "02-tier-key",
+  "seconds": 14.9
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "03-outlier",
+  "seconds": 17.5
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "04-dataannotation",
+  "seconds": 15.1
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "05-handshake",
+  "seconds": 15.1
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "06-mercor",
+  "seconds": 15.1
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "07-prolific",
+  "seconds": 15.1
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "08-tier-list",
+  "seconds": 14.5
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "09-this-week",
+  "seconds": 10.7
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "10-mistakes",
+  "seconds": 14.9
+ },
+ {
+  "video": "01-ai-training-platforms",
+  "id": "11-never-pay",
+  "seconds": 6
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "02-how-it-works",
+  "seconds": 12.6
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "03-three-things",
+  "seconds": 14.1
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "04-vague-vs-specific",
+  "seconds": 13
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "05-clear",
+  "seconds": 21.5
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "06-practice-prompt",
+  "seconds": 12.6
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "07-feedback-prompt",
+  "seconds": 14.1
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "08-on-the-day",
+  "seconds": 16.5
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "09-mistakes",
+  "seconds": 14.9
+ },
+ {
+  "video": "02-ai-interview",
+  "id": "10-recap",
+  "seconds": 6
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "02-receipt",
+  "seconds": 6
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "03-when-they-help",
+  "seconds": 14.1
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "04-courses",
+  "seconds": 15.9
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "05-so-what",
+  "seconds": 6
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "06-cert-vs-project",
+  "seconds": 15.8
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "07-ranking",
+  "seconds": 14.1
+ },
+ {
+  "video": "03-ai-certificates",
+  "id": "08-this-week",
+  "seconds": 12.6
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "02-recipe-vs-dinner",
+  "seconds": 15.8
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "03-how-it-works",
+  "seconds": 14.5
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "04-talks-acts",
+  "seconds": 6
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "05-agent-instruction",
+  "seconds": 9.4
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "06-examples",
+  "seconds": 14.1
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "07-tools",
+  "seconds": 13.3
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "08-intern",
+  "seconds": 6
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "09-brief",
+  "seconds": 21.5
+ },
+ {
+  "video": "04-ai-agents",
+  "id": "10-start",
+  "seconds": 12.6
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "02-tour",
+  "seconds": 16.5
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "03-privacy",
+  "seconds": 6
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "04-task1-tidy",
+  "seconds": 13.3
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "05-task2-roleplay",
+  "seconds": 12.1
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "06-task2-debrief",
+  "seconds": 8.4
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "07-task3-plan",
+  "seconds": 11.4
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "08-task4-interview",
+  "seconds": 11
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "09-instructions",
+  "seconds": 9.8
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "10-styles",
+  "seconds": 14.1
+ },
+ {
+  "video": "05-claude-beginners",
+  "id": "11-try-four",
+  "seconds": 6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "02-renamed",
+  "seconds": 6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "03-difference",
+  "seconds": 12.2
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "04-setup",
+  "seconds": 12.6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "05-sources",
+  "seconds": 15.5
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "06-limits-free",
+  "seconds": 6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "07-audio-prompt",
+  "seconds": 10.4
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "08-citations",
+  "seconds": 6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "09-quiz-prompt",
+  "seconds": 10.2
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "10-sunday",
+  "seconds": 12.6
+ },
+ {
+  "video": "06-gemini-notebook",
+  "id": "11-limits",
+  "seconds": 13.5
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "02-satnav",
+  "seconds": 15.8
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "03-six-roles",
+  "seconds": 21.3
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "04-cso",
+  "seconds": 6
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "05-fit",
+  "seconds": 14.7
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "06-already-counts",
+  "seconds": 16.5
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "07-start",
+  "seconds": 10.7
+ },
+ {
+  "video": "07-health-professionals",
+  "id": "08-dont-leave",
+  "seconds": 6
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "01-title",
+  "seconds": 6
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "02-highway-code",
+  "seconds": 14
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "03-four-words",
+  "seconds": 13.3
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "04-eu-ai-act",
+  "seconds": 15.1
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "05-roles",
+  "seconds": 18.5
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "06-who-fits",
+  "seconds": 15.5
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "07-question",
+  "seconds": 6
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "08-safe",
+  "seconds": 18.1
+ },
+ {
+  "video": "08-ai-governance",
+  "id": "09-safely",
+  "seconds": 6
+ }
+]
