@@ -1,151 +1,117 @@
-# 01. AI training platforms tier list (Outlier, DataAnnotation, Handshake AI and more)
+# 01. AI training platforms: my honest tier list
 
-**Format:** Long-form, roughly 8 to 10 minutes once recorded (about 1,100 to 1,300 spoken words)
-**References used:** Nate Herk (testing the tools), Mark Tilbury (tier list structure), Sandeep Swadia (lowering anxiety)
-**Search data:** "Outlier AI" ~120k/month, "Handshake AI" ~95k/month, "make money training AI" ~26k/month (low competition), "DataAnnotation tech" up 37%
+**Length:** about 9 to 10 minutes with the screen cutaways (around 1,393 spoken words)
+**Screens:** `screens/01-ai-training-platforms/`
+**Title:** I Compared 5 AI Training Platforms. Here's My Honest Tier List (UK)
+**Alt title:** Outlier vs DataAnnotation vs Handshake AI vs Mercor: Which Is Worth It?
+**Thumbnail:** "WORTH IT?" in the yellow box, a white tier-list card with S and C rows showing, you pointing at it
 
 ---
 
 ## Hook options
 
-1. **(Sandeep)** If you've been looking at all these AI training sites and feeling a bit lost about which ones are real and which ones are a waste of your evening, you're not behind, you just need a clearer map.
-2. **(Nate Herk)** I signed up to the five AI training platforms everyone keeps asking me about, and I'm going to show you exactly what happened with each one.
-3. **(Mark Tilbury)** I've ranked the biggest AI training platforms from the ones I'd sign up to tonight down to the ones I'd skip, and a couple of the results surprised me.
+1. If you've been looking at all these AI training sites and wondering which ones are real and which ones are a waste of your evening, you're not behind, you just need a clearer map.
+2. I've put the five AI training platforms everyone keeps asking me about into one tier list, from the one I'd sign up to tonight to the one most people in the UK can skip.
+3. Since my Mercor video went up, my comments have been full of one question, and it's "okay, but what about Outlier?"
 
 ---
 
-## Full script (using hook 2)
+## Script
 
-[ON-SCREEN TEXT: I tested 5 AI training platforms]
+[SCREEN: 01-title.mp4]
 
-I signed up to the five AI training platforms everyone keeps asking me about, and I'm going to show you exactly what happened with each one.
+I've put the five AI training platforms everyone keeps asking me about into one tier list, from the one I'd sign up to tonight to the one most people in the UK can skip.
 
-Since I made the Mercor videos, the comments and messages have been full of the same question, which is basically "okay, but what about Outlier, and what about DataAnnotation, and is Handshake AI the same thing?" So I thought, rather than guessing, I'd go through them properly and put them into a simple tier list.
+Since my Mercor video went up, my comments have been full of the same question. What about Outlier, what about DataAnnotation, and is Handshake AI the same thing? So in this video I'm going to go through all five, tell you who each one suits, roughly what they pay, and the one thing to watch out for on each. And stay with me until the end, as one of these is very popular on YouTube right now but most people in the UK can't actually take the work.
 
-[B-ROLL: laptop open at a kitchen table, a mug of coffee, browser tabs with the five sites]
+Now, a bit of context on where I'm coming from. I'm a GP, and in the summer of 2025 I applied for my first AI roles on a day off, after one too many three hour commutes. I've been doing AI work alongside clinical work ever since. I've used Mercor, micro1 and Prolific myself. For Outlier, DataAnnotation and Handshake AI, I've gone through their sign-up pages, their rules and what people are actually reporting, so I'll be clear about which is which.
 
-Before we start, I want to say something to anyone who feels a bit overwhelmed by all of this. You don't need to be technical to do this kind of work, and you definitely don't need to sign up to everything. Most people I talk to who are earning something from AI training work are on two, maybe three platforms, and they picked the ones that fit the expertise they already have.
+[SCREEN: 02-tier-key.mp4]
 
-[ON-SCREEN TEXT: You only need 2 or 3]
+Here's how I've ranked them. I'm thinking about someone with professional experience, living in the UK, who wants a steady bit of side income. S tier is where I'd start, as your expertise is actually worth something there. A tier is worth adding, but it's not fully in your control. B tier is a fine backup, but I wouldn't build any plans around it. And C tier is one to skip for now, usually as it's not open to most people here.
 
-So here's how this video works. I'll go through each platform, tell you what the sign-up was actually like, who it suits, and roughly what people report earning. Then at the end I'll put them all into a tier list so you can see at a glance where I'd start if I were you.
+### Number one, Outlier
 
-[ON-SCREEN TEXT: The tier list. S = start here, A = worth adding, B = only if it fits you, C = skip for now]
+[SCREEN: 03-outlier.mp4]
 
-### Platform 1: Outlier
+Let's start with Outlier, which is the one with the most noise around it. It's run by Scale AI, and it takes generalists as well as specialists in things like maths, law and medicine.
 
-[SCREEN: Outlier sign-up page]
+For UK generalist work, the listings I found sit somewhere around twelve to thirty five dollars an hour, depending on the project and how good your work is, and they pay weekly through PayPal or AirTM.
 
-Let's start with Outlier, which is probably the one with the most noise around it. Outlier is run by Scale AI, and it works with a huge range of people, from general writers to specialists in things like maths, law and medicine.
+The thing I'd want you to know about Outlier is that it can be feast or famine. Some people get steady work for weeks, and other people get onboarded and then open their dashboard to find nothing there. That's the main complaint you'll see in reviews, and I think it's fair to go in expecting it.
 
-When I signed up, [YOUR STORY: what the Outlier sign-up and assessment was like for you, how long it took, anything that confused you].
+I'd think of Outlier a bit like signing up with a temping agency. You might get a brilliant placement, or you might sit by the phone for a while. So it's a good option to have, but I wouldn't make it your whole plan.
 
-The thing I'd want you to know about Outlier is that the experience seems to vary a lot depending on which project you land on. Some people get steady work for weeks, and other people get onboarded and then sit there with nothing to do. That's the main frustration you'll see in reviews, and I think it's fair to go in expecting a bit of that.
+### Number two, DataAnnotation
 
-The pay for general tasks tends to sit at the lower end, and the specialist projects pay quite a bit more. [FACT TO CHECK: current Outlier pay ranges for general and expert tasks.]
+[SCREEN: 04-dataannotation.mp4]
 
-I'd think of Outlier a bit like signing up with a temping agency. You might get a brilliant placement, or you might wait by the phone for a while, so it's worth having it as one option among a few rather than your whole plan.
+Next is DataAnnotation. Searches for this one have gone up a lot recently, and the good news for us is that it's open to the UK, along with the US, Canada, Ireland, Australia and New Zealand.
 
-### Platform 2: DataAnnotation
+Their own figures say work starts at twenty dollars an hour, and specialists can earn fifty to a hundred dollars an hour or more.
 
-[SCREEN: DataAnnotation sign-up page]
+Here's the bit you really need to know. Getting in comes down to one starter assessment, which takes about an hour, and you only get one attempt. There's no retake and no feedback, and some people simply never hear back.
 
-Next is DataAnnotation, which you'll sometimes see written as DataAnnotation dot tech. Searches for this one have gone up a lot recently, and I think part of that is that people who get in tend to talk about it quite positively.
+So here's a tip from me. Treat that assessment like a piece of work you'd be proud to hand in at your day job. Do it when you're fresh, not at eleven at night after the kids are finally asleep, and read every instruction twice. I learned this the hard way on another platform. I was given a science test for a clinical role, and most of it turned out to be plant science. I didn't pass. I told them it didn't match the role, they let me redo it with clinical questions, and I passed. With DataAnnotation you don't get that second chance, so go in prepared.
 
-The sign-up starts with an assessment, and here's the slightly odd part, you often don't hear back for a while, and sometimes you don't hear back at all. [YOUR STORY: did you hear back from DataAnnotation, and how long did it take?]
+### Number three, Handshake AI
 
-If you do get in, the work is usually writing, rating and checking AI answers, and there are coding and specialist streams too. People often say they like being able to pick tasks from a list rather than waiting to be given a project.
+[SCREEN: 05-handshake.mp4]
 
-[FACT TO CHECK: DataAnnotation starting pay and whether UK applicants are currently accepted.]
+Handshake AI is the one that's everywhere on YouTube right now. Handshake started as a careers site for students and graduates, and their AI side looks for experts and people with postgraduate degrees. Pay is set per project, and the listings I found ranged from about seventeen dollars an hour up to a hundred and fifty.
 
-My honest view is that the assessment is the whole game with this one. Take your time over it, write clearly, and treat it like you would a piece of work you're proud of rather than a quick form.
+And this is the thing I promised you at the start. Most of their projects need US work authorisation. There are a few roles in other countries, but for most of us in the UK, the bulk of what you see on those videos isn't open to us yet. So if you do look, check the location on every single listing before you spend any time on it.
 
-### Platform 3: Handshake AI
+### Number four, Mercor
 
-[SCREEN: Handshake AI page]
+[SCREEN: 06-mercor.mp4]
 
-Handshake AI is a newer one, and it's a bit different from the others. Handshake started as a careers platform for students and graduates, and their AI side focuses more on people with deeper expertise, so postgraduate degrees, professional qualifications and specialist knowledge.
+I won't go over Mercor in detail again, as I've done a full walkthrough, and it's on the screen now.
 
-[YOUR STORY: your experience signing up to Handshake AI, or what you noticed when you looked at it.]
+The short version is that you upload your CV, do an AI interview that takes about twenty minutes, and some roles add a short test. They pay every Wednesday, in US dollars through Stripe. And don't forget, your very first payment is held for seven days, so don't panic when nothing arrives that first week.
 
-If you have a professional background, like medicine, law, finance, engineering or teaching, this is one I'd look at closely, since that's who they seem to want. [FACT TO CHECK: Handshake AI eligibility rules, whether it's open outside the US, and typical pay for expert projects.]
+### Number five, Prolific
 
-### Platform 4: Mercor
+[SCREEN: 07-prolific.mp4]
 
-[SCREEN: Mercor homepage]
+And the last one is Prolific, which I covered in my "Is Mercor Legit" video. It started as a site for paid research studies, and they've now added AI training tasks on top. Studies have a minimum hourly rate that Prolific sets, and the AI tasks often pay more.
 
-I won't go over Mercor in detail again, since I've done a full walkthrough already, and I'll link it on screen now.
-
-[ON-SCREEN TEXT: Full Mercor walkthrough, link above]
-
-The short version is that Mercor uses an AI interview, it leans towards professionals and experts, and the pay for specialist roles can be good. The waiting can be long though, and you can do everything right and still not get matched for a while.
-
-### Platform 5: Prolific
-
-[SCREEN: Prolific dashboard]
-
-And the last one is Prolific, which I also covered in my "Is Mercor legit" video. Prolific started as a research survey site, so a lot of the work is short studies, and they've added AI training tasks on top of that.
-
-It's lower pay per hour than the expert platforms, but it's one of the easiest to get into, and it's a gentle way to find out whether you actually enjoy this kind of work before you put hours into harder assessments.
+It won't pay as much as the expert platforms, but it's one of the easiest to get into. I think it's a lovely, low pressure way to find out whether you actually enjoy this kind of work before you put hours into harder assessments.
 
 ### The tier list
 
-[SCREEN: tier list graphic being filled in]
+[SCREEN: 08-tier-list.mp4]
 
-Okay, so here's where I'd put them, and remember this is based on someone with professional experience who wants a steady side income, so your list might look a bit different.
+So here's where I'd put them. In S tier, Mercor. It's where my clinical background has actually been worth the most, and the pay reflects that.
 
-[ON-SCREEN TEXT: S tier]
+In A tier, DataAnnotation. It's open to the UK and the starting pay is decent, but it all comes down to that one assessment and whether they get back to you.
 
-In S tier, I'd put [YOUR CHOICE: probably Mercor and Handshake AI if you have specialist expertise]. These are the ones where your professional background is actually worth something, and the pay reflects that.
+In B tier, Outlier and Prolific. Both are worth signing up to as backups, but I wouldn't plan your month around either of them.
 
-[ON-SCREEN TEXT: A tier]
+And in C tier, for now, Handshake AI. I'm not saying it's bad. I'm saying most of the work isn't open to people in the UK yet, and I'd rather you spent your evening on something you can actually get.
 
-In A tier, I'd put [YOUR CHOICE: probably DataAnnotation]. When you get in it seems to be one of the more reliable ones, but you have no control over whether they say yes.
+### What I'd do this week
 
-[ON-SCREEN TEXT: B tier]
+[SCREEN: 09-this-week.mp4]
 
-In B tier, I'd put [YOUR CHOICE: probably Outlier]. It's worth signing up to, but I wouldn't build any plans around it until you've had a few weeks of steady work.
+If you're watching this thinking "right, but where do I actually start," here's what I'd do.
 
-[ON-SCREEN TEXT: C tier]
+I'd pick one expert platform that fits my background and one easier platform, so I'm not just sitting around waiting. Then I'd keep a simple note of when I applied, what I heard back and what each task paid. After a month, you'll know which one is worth your time.
 
-And Prolific I'd put in [YOUR CHOICE], since it's brilliant as a starting point and a way to test the water, but it's not where most professionals will end up earning most of their money.
+### Mistakes to avoid
 
-### What I'd actually do if I were starting this week
+[SCREEN: 10-mistakes.mp4]
 
-[B-ROLL: writing a short list in a notebook]
+Now the mistakes to avoid. Number one, signing up to everything at once. You end up with half-finished profiles everywhere and nothing done properly. Number two, rushing a one-shot assessment. Number three, applying to roles you can't take from the UK, so read the location line every time. And number four, paying anybody to get you in.
 
-If you're watching this and thinking "right, but where do I actually start," here's what I'd do.
+[SCREEN: 11-never-pay.mp4]
 
-I'd pick one expert platform that fits my background and one easier platform so I'm not just sitting around waiting. I'd set aside one evening to do the assessments properly, with no rushing. Then I'd keep a simple note of when I applied, what I heard back and how much each task paid, so after a month I can see which one is actually worth my time.
+None of the real platforms charge you to join. If someone messages you on WhatsApp offering to get you through for a fee, walk away.
 
-[ON-SCREEN TEXT: 1 expert platform + 1 easy platform + 1 simple tracker]
+One more honest note. Even a platform that looks good on paper can turn out not to suit you. I recently turned down an AI project that only paid for work that got approved, and the time it estimated for each task looked very ambitious. The headline rate was good, but it wasn't the right deal for me, and it's fine to say no.
 
-I'd also be really careful with anyone who asks you to pay to join, or who wants your bank details before you've done a single task. None of the real platforms I've looked at charge you to work for them.
+The way I see it, these platforms are a way of using what you already know to buy back a bit of your time. For me, that's meant fewer clinical hours and walking the dog in the morning without rushing. You start with one profile and build from there.
 
-[ON-SCREEN TEXT: Never pay to join]
+I share new UK-friendly AI roles every Friday in my free newsletter, and the link is down below. I use AI to work differently, explore new opportunities, and build a more flexible life, and this channel shows you how.
 
-I'm still working out which of these fit around my own week, and I'll keep sharing what I find, including the bits that don't work.
-
-So I'd love to know, which of these platforms have you tried, and did you actually hear back?
-
----
-
-## Title and thumbnail
-
-- **Title:** I Tested 5 AI Training Platforms. Here's My Honest Tier List
-- **Alt title:** Outlier vs DataAnnotation vs Handshake AI: Which Is Worth It in 2026?
-- **Thumbnail text:** WORTH IT?
-
-## Placeholders to fill
-
-- Your Outlier sign-up and assessment experience
-- Whether DataAnnotation got back to you and how long it took
-- Your Handshake AI experience or first impressions
-- Your final tier placements (my suggestions are in the brackets)
-
-## Facts to check before recording
-
-- Current pay ranges for Outlier general and expert tasks
-- DataAnnotation starting pay and UK eligibility
-- Handshake AI eligibility outside the US and typical expert pay
-- That none of these charge a joining fee (true as far as I know, but worth a quick check)
+So tell me, which of these platforms have you tried, and did you actually hear back?

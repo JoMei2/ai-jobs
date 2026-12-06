@@ -1,130 +1,103 @@
-# 06. NotebookLM for busy professionals
+# 06. NotebookLM (now Gemini Notebook) for busy professionals
 
-**Format:** Long-form, roughly 8 to 10 minutes once recorded (about 1,100 to 1,300 spoken words, lots of screen time)
-**References used:** Nate Herk (show it working), Sabrina Ramonov (copy-today workflow, one person with the reach of a team), Steven Bartlett (real life, messy middle)
-**Search data:** "NotebookLM tutorial" ~166k/month, "NotebookLM tutorial for beginners" up 90%, "NotebookLM audio overview" up 84% with low competition (30).
+**Length:** about 6 to 7 minutes with the screen cutaways (around 881 spoken words)
+**Screens:** `screens/06-gemini-notebook/`
+**Title:** NotebookLM for Busy Professionals: Turn Any Document Into a Podcast
+**Alt title:** NotebookLM Is Now Gemini Notebook: Beginner's Guide for Busy People
+**Thumbnail:** "READING → PODCAST" with a white card showing a document turning into a sound wave, you with headphones round your neck
+
+Note: Google renamed NotebookLM to Gemini Notebook in July 2026. People still search "NotebookLM" far more, so the title uses the old name and the script explains the change.
 
 ---
 
 ## Hook options
 
-1. **(Sabrina Ramonov)** I turned a 40-page document I'd been avoiding into a 15-minute podcast I listened to on the school run, and I'm going to show you exactly how.
-2. **(Steven Bartlett)** I've had the same pile of reading sitting on my desk for weeks, and I finally found a way to get through it that actually fits around three kids and a full week.
-3. **(Nate Herk)** NotebookLM is the most useful free AI tool I don't hear professionals talking about, and you don't need to be technical to use it.
+1. My reading pile never gets smaller, and this free tool turns the documents I've been avoiding into a podcast I can listen to on the school run.
+2. NotebookLM is the most useful free AI tool I don't hear professionals talking about, and it's just changed its name, so let me show you how to use it.
+3. If you've got a stack of policies, guidelines or reports you know you should read, this is for you.
 
 ---
 
-## Full script (using hook 1)
+## Script
 
-[ON-SCREEN TEXT: NotebookLM for busy professionals]
+[SCREEN: 01-title.mp4]
 
-I turned a 40-page document I'd been avoiding into a 15-minute podcast I listened to on the school run, and I'm going to show you exactly how.
+My reading pile never gets smaller, and this free tool turns the documents I've been avoiding into a podcast I can listen to on the school run.
 
-[B-ROLL: car interior, phone on the dashboard, a podcast playing]
+With clinical work, three kids and this channel, there's always a guideline update, a long policy or a report I know I should read. And I'm guessing you've got your own version of that pile. So in this video I'm going to show you the tool I'd point any busy professional to first, how to set it up, three ways to use it, and the limits you need to know about. And stay with me until the end, as I'll share a simple Sunday routine that makes it actually stick.
 
-[YOUR STORY: the real document you turned into an audio overview, and the moment you realised it worked. Change "40-page" and "15-minute" to your real numbers.]
+[SCREEN: 02-renamed.mp4]
 
-The tool is called NotebookLM, it's made by Google, and it's free to start with. What makes it different from ChatGPT or Claude is that it only works with the documents you give it. So rather than pulling answers from the whole internet, it reads your sources and answers from those, and it shows you exactly where each answer came from.
+First, a quick bit of housekeeping. You might know this tool as NotebookLM. In July this year, Google renamed it Gemini Notebook. It's the same tool with a new name, so if you see either name, they're the same thing.
 
-[ON-SCREEN TEXT: It only uses YOUR documents]
+### Why it's different
 
-In this video I'll show you how to set it up, three ways I'd use it as a busy professional, and the limits you need to know about.
+[SCREEN: 03-difference.mp4]
 
-[ON-SCREEN TEXT: Set up / 3 uses / Limits]
+What makes it different from ChatGPT or Claude is that it only works with the documents you give it. Rather than answering from everything it's ever learned, it reads your sources, answers from those, and shows you the exact sentence each answer came from.
+
+As a doctor, that's the part that won me over. When I'm reading something I might act on, I don't want a confident summary. I want to see where it actually says that.
 
 ### Setting it up
 
-[SCREEN: NotebookLM home page]
+[SCREEN: 04-setup.mp4]
 
-You go to NotebookLM, sign in with a Google account, and create a new notebook. [FACT TO CHECK: current URL and whether a personal Google account is enough.]
+Setting it up is simple. You sign in with a Google account, create a new notebook, add your sources, and then you can ask questions or listen.
 
-[SCREEN: adding sources]
+I think of a notebook like a ring binder for one topic. You put everything about that topic in it, and then it becomes something you can talk to.
 
-Then you add your sources. These can be PDFs, Google Docs, website links, YouTube videos or text you paste in. I think of a notebook like a ring binder for one topic. You put everything about that topic in it, and then you can ask it questions.
+[SCREEN: 05-sources.mp4]
 
-[ON-SCREEN TEXT: One notebook = one ring binder]
+You can add PDFs and uploaded files, Google Docs, website links, YouTube videos, or text you paste straight in.
 
-[FACT TO CHECK: current source limit per notebook and file size limit.]
+[SCREEN: 06-limits-free.mp4]
 
-A quick note on privacy. Please only upload things you're allowed to share. Don't put in anything with patient, client or personal details unless your workplace has approved it.
+On the free plan, you can add up to fifty sources in each notebook, and each one can be up to half a million words, which is more than most of us will ever need. And the same rule applies here as always. Only upload things you're allowed to share. No patient, client or personal details unless your workplace has approved it.
 
-### Use 1: The audio overview
+### Use one, the audio overview
 
-[SCREEN: clicking Audio Overview]
+[SCREEN: 07-audio-prompt.mp4]
 
-This is the feature everyone talks about, and for good reason. You click audio overview, and it creates a conversation between two AI hosts, a bit like a podcast, talking through your documents.
+This is the feature everyone talks about. You click audio overview, and it creates a conversation between two AI hosts, a bit like a podcast, talking through your documents.
 
-[SCREEN: audio overview playing with waveform]
+And here's a tip from me. Before you generate it, customise it. I'll type something like, "Focus on what's changed since the last version and what it means for someone working in a small team. Keep it practical."
 
-You can also customise it before it's generated. I'll type something like, "Focus on what's changed since the last version and what it means for someone working in a small team. Keep it practical."
+That one instruction makes a huge difference. Without it you get a general summary. With it, you get something that feels like it was made for you. Then I listen while I'm driving, walking the dog, or cooking dinner.
 
-[ON-SCREEN TEXT: Tell it who's listening]
+### Use two, asking questions with sources
 
-That one instruction makes a huge difference. Without it, you get a general summary. With it, you get something that feels like it was made for you.
+[SCREEN: 08-citations.mp4]
 
-[YOUR STORY: when and where you listen to these, for example on the school run, at the gym, while cooking.]
+The second thing I'd use all the time is the chat. You ask questions about your documents, and every answer has little numbers you can click to see the exact sentence it came from.
 
-### Use 2: Asking questions with sources
+So if I'm checking a guideline, I'll ask something like, "What does this say about how often this should be reviewed?" and then I click through to check the original.
 
-[SCREEN: chat panel, question typed, answer with numbered citations]
+It can still get things wrong, and it can still miss something. So treat it like a very good assistant who's read everything for you, but always check the original for anything you're going to act on.
 
-The second thing I use all the time is the chat. You can ask questions about your documents, and every answer has little numbers you can click to see the exact sentence it came from.
+### Use three, learning something new
 
-[ON-SCREEN TEXT: Click the number, see the source]
+[SCREEN: 09-quiz-prompt.mp4]
 
-This is what makes it feel trustworthy for professional reading. If I'm checking a guideline or a policy, I don't want a confident summary, I want to see where it says that. So I'll ask, "What does this say about how often this should be reviewed?" and then I click through to check.
+The third use is for learning something new, which is perfect if you're moving into a new area of work. There are options to make things like a study guide, a briefing document and flashcards, and you can ask it to quiz you.
 
-[ON-SCREEN TEXT: Always click through on anything important]
+I'd type, "Quiz me with five questions on the most important points, one at a time. Tell me what I missed after each answer."
 
-It can still get things wrong, and it can still miss something. So treat it like a very good research assistant who's read the documents, but always check the original for anything you'll act on.
+If you're doing a course, preparing for an interview, or getting up to speed on a new client, this is a brilliant way to check you actually understood it, rather than just read it.
 
-### Use 3: Making study notes and a quiz
+### The Sunday notebook
 
-[SCREEN: study guide, FAQ, briefing doc options]
+[SCREEN: 10-sunday.mp4]
 
-The third use is for learning something new, which is perfect if you're moving into a new area of work.
+And here's the routine I promised you. On Sunday evening, take the three or four things you know you should read this week, the newsletter, the policy update, the long email thread, and drop them into one notebook. Make an audio overview. Listen to it on Monday while you're getting on with something else. Then use the chat during the week for anything you need to check properly.
 
-There are buttons for things like a study guide, a briefing document and an FAQ. [FACT TO CHECK: current names of these options, plus whether flashcards and quizzes are available.] I'll often make a briefing document first, read that, and then ask the chat, "Quiz me with five questions on the most important points, one at a time."
+It's not about reading less carefully. It's about getting the big picture first, so the careful reading is quicker.
 
-[ON-SCREEN TEXT: "Quiz me, one at a time"]
+### What it's not good at
 
-If you're doing a course, preparing for an interview or getting up to speed on a new client, this is a brilliant way to check you actually understood it rather than just read it.
+[SCREEN: 11-limits.mp4]
 
-### A simple weekly routine
+I want to be honest about the limits. The audio hosts can sound very sure of themselves, even when they've slightly misunderstood something. It can only work with what you give it, so if your sources are out of date, the answers will be too. And it's no replacement for actually reading the parts you're going to act on.
 
-[ON-SCREEN TEXT: The Sunday notebook]
+I share new UK-friendly AI roles every Friday in my free newsletter, and the link is down below. I use AI to work differently, explore new opportunities, and build a more flexible life, and this channel shows you how.
 
-Here's how I'd fit this into a real week. On Sunday evening, take the three or four things you know you should read this week, the newsletter, the policy update, the long email thread, and drop them into one notebook. Generate an audio overview. Listen to it on Monday on the way to work or while you're doing something else. Then use the chat for anything you need to check properly.
-
-It's not about reading less carefully. It's about getting the big picture first so the careful reading is quicker.
-
-### The limits
-
-[B-ROLL: calm desk shot]
-
-I want to be honest about what it's not good at. The audio hosts can sound very confident even when they've slightly misunderstood something. It can only work with what you give it, so if your sources are out of date, the answers will be too. And it's not a replacement for actually reading the bits that really count.
-
-[YOUR STORY: one time NotebookLM got something slightly wrong or missed something, if you've had one.]
-
-So I'd love to know, what's the one document you've been avoiding that you'd turn into a podcast first?
-
----
-
-## Title and thumbnail
-
-- **Title:** NotebookLM for Busy Professionals: Turn Any Document Into a Podcast
-- **Alt title:** NotebookLM Tutorial for Beginners (The Free AI Tool I Use Every Week)
-- **Thumbnail text:** READING → PODCAST
-
-## Placeholders to fill
-
-- The real document you turned into an audio overview, with true page count and audio length
-- When and where you listen
-- A time it got something wrong, if you have one
-
-## Facts to check before recording
-
-- Current NotebookLM URL and account requirements
-- Source limits per notebook and file size limits
-- Current names of the study guide, briefing doc, FAQ, flashcard and quiz features
-- Whether audio overview customisation is still available on the free plan
+So tell me, what's the one document you've been avoiding that you'd turn into a podcast first?

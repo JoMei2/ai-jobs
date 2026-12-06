@@ -1,130 +1,99 @@
 # 07. AI jobs for nurses, pharmacists and other health professionals
 
-**Format:** Long-form, roughly 8 to 10 minutes once recorded (about 1,100 to 1,300 spoken words)
-**References used:** Sandeep Swadia (reassurance, named framework), Steven Bartlett (honest, friend across the table), Nate Herk (tie each role to a real use)
-**Search data:** Small volume on "AI jobs for nurses" itself, but "remote nurse jobs" ~14k/month with very low competition (17). Widens the channel beyond doctors and links to your health roles page.
+**Length:** about 6 to 7 minutes with the screen cutaways (around 970 spoken words)
+**Screens:** `screens/07-health-professionals/`
+**Title:** AI Jobs for Nurses, Pharmacists and Health Professionals (No Coding)
+**Alt title:** It's Not Just Doctors: 6 AI Roles for Health Professionals
+**Thumbnail:** "NOT JUST DOCTORS" with white cards labelled Nurse, Pharmacist, Physio each with a teal tick
 
 ---
 
 ## Hook options
 
-1. **(Sandeep)** If you're a nurse, pharmacist, physio or any health professional and you've been told AI jobs are only for doctors or engineers, I want to show you why that's simply not true.
-2. **(Steven Bartlett)** Some of the sharpest clinical judgement I've ever seen came from nurses and pharmacists, and the AI companies are starting to notice.
-3. **(Nate Herk)** Here are six AI roles that health professionals are being hired for right now, and none of them need you to write code.
+1. If you're a nurse, pharmacist, physio or any health professional and you've been told AI jobs are only for doctors or engineers, I want to show you why that isn't true.
+2. In twenty years of general practice, some of the best clinical catches I saw came from nurses and pharmacists, and the AI companies are starting to notice.
+3. Here are six AI roles health professionals can do right now, and none of them need you to write code.
 
 ---
 
-## Full script (using hook 1, with hook 2 woven in)
+## Script
 
-[ON-SCREEN TEXT: AI jobs for health professionals (not just doctors)]
+[SCREEN: 01-title.mp4]
 
-If you're a nurse, pharmacist, physio or any health professional and you've been told AI jobs are only for doctors or engineers, I want to show you why that's simply not true.
+If you're a nurse, pharmacist, physio or any health professional and you've been told AI jobs are only for doctors or engineers, I want to show you why that isn't true.
 
-[B-ROLL: hospital corridor, a pharmacy counter, a physio room, all calm and generic]
+A lot of my videos have been about doctors moving into AI. And every time I post one, I get messages from nurses, pharmacists, midwives, paramedics and other health professionals asking, "Does any of this apply to me?" The honest answer is yes, and for some of these roles you might actually be a better fit than a doctor.
 
-A lot of my videos have been about doctors moving into AI, and every time I post one, I get messages from nurses, pharmacists, midwives, paramedics and allied health professionals asking, "Does this apply to me?"
+So in this video I'll explain why your experience is valuable to AI companies, go through six types of roles, and then give you a quick way to work out which one suits you. And stay with me until the end, as there's one UK role that a lot of people assume is only for doctors, and it isn't.
 
-The honest answer is yes, and in some cases you might actually be a better fit.
-
-[YOUR STORY: a nurse, pharmacist or other colleague whose judgement you really relied on, described without names or identifying details.]
-
-So in this video I'll explain why your experience is valuable to AI companies, go through six types of roles, and then give you a simple way to work out which one fits you best.
-
-[ON-SCREEN TEXT: Why you / 6 roles / Which one fits]
+In twenty years of general practice, some of the best clinical catches I saw came from practice nurses and pharmacists. The interaction nobody else spotted. The patient who "just wasn't themselves." That kind of knowledge is exactly what AI is missing.
 
 ### Why your experience is valuable
 
-[ON-SCREEN TEXT: AI needs people who know how care really works]
+[SCREEN: 02-satnav.mp4]
 
-Here's what's going on. AI tools in healthcare are being trained and tested on huge amounts of medical information. But medical textbooks don't tell you how care actually happens on a busy ward at three in the morning, or what a patient really means when they say they're "a bit off," or which drug interactions catch people out in real life.
+Here's what's going on. AI tools in healthcare are trained and tested on huge amounts of medical information. But textbooks don't tell you how care actually happens on a busy ward at three in the morning, or what a patient really means when they say they feel "a bit off," or which drug interactions catch people out in real life.
 
-That kind of knowledge lives in the heads of the people doing the work every day, and a lot of those people are nurses, pharmacists and allied health professionals.
-
-Think of it like a satnav. The map might be technically correct, but the person who drives that road every day knows about the school run traffic, the dodgy junction and the shortcut. AI companies need people who know the shortcuts and the dodgy junctions.
+Think of it like a satnav. The map might be technically correct, but the person who drives that road every day knows about the school run traffic, the awkward junction and the shortcut. AI companies need people who know the shortcuts and the awkward junctions, and a lot of those people are nurses, pharmacists and allied health professionals.
 
 ### Six roles to know about
 
-[ON-SCREEN TEXT: 1. Clinical AI trainer or evaluator]
+[SCREEN: 03-six-roles.mp4]
 
-The first is clinical AI trainer or evaluator. This is the work on platforms like Mercor, Outlier and Handshake AI, where you review AI answers to health questions and say whether they're safe, accurate and helpful. Some projects specifically ask for nurses or pharmacists. [FACT TO CHECK: one or two real examples of current projects asking for nurses or pharmacists.]
+So here are six roles to know about.
 
-[ON-SCREEN TEXT: 2. Medical data annotator]
+The first is clinical AI trainer or evaluator. This is the work on platforms like Mercor, where you review AI answers to health questions and judge whether they're safe, accurate and helpful. It's the kind of work I do myself, and some projects specifically ask for nursing or pharmacy experience.
 
-The second is medical data annotator, where you label clinical information so AI can learn from it. I did a Short on this, which I'll link.
+The second is medical data annotator, where you label clinical information so AI can learn from it.
 
-[ON-SCREEN TEXT: 3. Clinical safety roles]
+The third is clinical safety, which I'll come back to in a moment.
 
-The third is clinical safety. In the UK, health software used in the NHS needs a clinical safety officer, and that role can be filled by registered clinicians, not just doctors. [FACT TO CHECK: confirm current DCB0129 and DCB0160 requirements and which registered professionals can act as clinical safety officer.]
+The fourth is clinical informatics, where you help hospitals and practices choose, set up and improve their digital systems, including AI tools. Nurses are often brilliant at this, as they know exactly where a system will slow people down.
 
-[ON-SCREEN TEXT: 4. Clinical informatics]
+The fifth is medicines AI, and this one is really for pharmacists. There's a growing need for people who can check AI tools that give medicines advice, flag interactions or support prescribing. Your knowledge here is so specific, and it's hard to replace.
 
-The fourth is clinical informatics, where you help hospitals and practices choose, set up and improve their digital systems, including AI tools. Nurses are often brilliant at this since they know exactly where a system will slow people down.
+And the sixth is working with health tech companies on their products. That means helping them understand what clinicians actually need, testing features, or training staff when a new tool rolls out.
 
-[ON-SCREEN TEXT: 5. Pharmacy and medicines AI]
+### The role people assume is only for doctors
 
-The fifth is specific to pharmacists. There's a growing need for people who can check AI tools that give medicines advice, flag interactions or support prescribing. Your knowledge here is incredibly specific, and it's hard to replace.
+[SCREEN: 04-cso.mp4]
 
-[ON-SCREEN TEXT: 6. Health tech product and implementation]
-
-And the sixth is working with health tech companies on their products, helping them understand what clinicians actually need, testing features, or training staff when a new tool rolls out.
+And this is the one I promised you at the start. In the UK, health software used in the NHS needs a clinical safety officer. A lot of people assume that has to be a doctor. It doesn't. It needs to be a registered clinician, so someone registered with a professional body like the NMC, the GPhC or the HCPC, plus clinical safety officer training. Job adverts for these roles regularly list nursing and pharmacy alongside medicine.
 
 ### The FIT check
 
-[ON-SCREEN TEXT: The FIT check]
+[SCREEN: 05-fit.mp4]
 
 So how do you work out which one suits you? I use a quick check I call FIT.
 
-[ON-SCREEN TEXT: F = Flexibility]
+F is flexibility. How much time do you really have? If it's a few evenings a month around shifts, the trainer and evaluator platforms are the easiest place to start. That's how I started, around clinics and family. If you want something more substantial, clinical safety or informatics might suit you better.
 
-F is flexibility. How much time do you actually have? If it's a few evenings a month, the trainer and evaluator platforms are the easiest to fit around shifts. If you want something more substantial, clinical safety or informatics might suit you better.
+I is interest. Do you enjoy checking detail and spotting errors? Then evaluation and safety. Do you enjoy fixing systems and helping people try new things? Then informatics or product work.
 
-[ON-SCREEN TEXT: I = Interest]
+T is track record. What have you already done that counts?
 
-I is interest. Do you enjoy checking detail and spotting errors? Then evaluation and safety. Do you enjoy fixing systems and helping people adopt new things? Then informatics or implementation.
+[SCREEN: 06-already-counts.mp4]
 
-[ON-SCREEN TEXT: T = Track record]
-
-T is track record. What have you already done that counts? If you've been a link nurse for a new system, led an audit, written a protocol or trained students, that's all relevant. Write it down.
-
-[YOUR STORY: optional, a time you watched a colleague's quiet bit of extra work, like being a system champion, turn into a new opportunity. Keep it anonymous.]
+And here's a tip from me. You've probably done far more relevant work than you realise. Being a link nurse or a champion for a new system. Leading an audit. Writing a protocol. Training students or new starters. Spotting a safety issue and getting it fixed. All of that counts. Write it down, as that list is the start of your CV for this kind of work.
 
 ### Where I'd start
 
-[B-ROLL: notebook, laptop, a cup of tea after a shift]
+[SCREEN: 07-start.mp4]
 
 If I were a nurse or pharmacist starting this week, I'd do three things.
 
 First, I'd sign up to one AI training platform that accepts my profession, just to get a feel for the work and earn a little.
 
-Second, I'd look on LinkedIn for people with job titles like "clinical safety officer," "nurse informaticist" or "clinical lead" at health tech companies, and read how they describe what they do.
+Second, I'd find three people on LinkedIn with job titles like nurse informaticist, clinical safety officer or clinical lead at a health tech company, and read how they describe what they do.
 
-Third, I'd write down every time I've helped bring in a new system, policy or way of working, since that's exactly the experience these roles ask for.
+And third, I'd write down every time I've helped bring in a new system, policy or way of working.
 
-[ON-SCREEN TEXT: 1 platform / 3 LinkedIn profiles / 1 list of your experience]
+I've also put together a list of health AI roles on my website, and the link is down below.
 
-I've also put together a list of health-focused AI roles on my website, and I'll leave the link in the description.
+[SCREEN: 08-dont-leave.mp4]
 
-[ON-SCREEN TEXT: Health AI roles list, link in description]
+You don't need to leave your profession to do any of this. I'm still a GP. Most people I know started with a few hours on the side, and built from there.
 
-You don't need to leave your profession to do any of this. Most people I know started with a few hours on the side.
+I share new UK-friendly AI roles every Friday in my free newsletter, and the link is down below. I use AI to work differently, explore new opportunities, and build a more flexible life, and this channel shows you how.
 
-So if you're a nurse, pharmacist or another health professional, which of these six roles feels closest to what you already do?
-
----
-
-## Title and thumbnail
-
-- **Title:** AI Jobs for Nurses, Pharmacists and Health Professionals (No Coding)
-- **Alt title:** It's Not Just Doctors: 6 AI Roles for Health Professionals
-- **Thumbnail text:** NOT JUST DOCTORS
-
-## Placeholders to fill
-
-- A nurse, pharmacist or colleague whose judgement you relied on (no names or identifying details)
-- Optional: a colleague's extra work that turned into an opportunity (anonymous)
-
-## Facts to check before recording
-
-- Real current examples of AI training projects asking for nurses or pharmacists
-- DCB0129 and DCB0160 clinical safety officer requirements, and which registered professionals qualify
-- Whether to name specific platforms that accept nurses, pharmacists and allied health professionals right now
+So if you're a nurse, pharmacist or another health professional, tell me, which of these six roles feels closest to what you already do?

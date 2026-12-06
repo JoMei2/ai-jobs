@@ -1,149 +1,105 @@
-# 05. Claude for complete beginners (for real work, not coding)
+# 05. Claude for complete beginners (real work, no coding)
 
-**Format:** Long-form, roughly 8 to 10 minutes once recorded (about 1,100 to 1,300 spoken words, plenty of screen time)
-**References used:** Nate Herk (live test, plain English), Sabrina Ramonov (copy-today workflows, make AI ask you questions), Sandeep Swadia (calm opening)
-**Search data:** "How to use Claude AI" ~197k/month and up 36%, "learn Claude AI" ~77k/month and up 40%, "Claude for beginners" ~98k/month. Competition is higher, so the angle is everyday professional work rather than a generic tour.
+**Length:** about 7 to 8 minutes with the screen cutaways (around 996 spoken words)
+**Screens:** `screens/05-claude-beginners/`
+**Title:** Claude AI for Complete Beginners: 4 Real Work Tasks (No Coding)
+**Alt title:** How to Use Claude AI for Work (Beginner's Guide 2026)
+**Thumbnail:** "CLAUDE, MADE EASY" with a white prompt card showing "Interview me...", you pointing at it
 
 ---
 
 ## Hook options
 
-1. **(Nate Herk)** You don't need to be technical to get a lot out of Claude, and in this video I'm going to show you four real work tasks I use it for, step by step, on screen.
-2. **(Sandeep)** If you've opened Claude, stared at the empty box and closed it again, you haven't done anything wrong, nobody gave you a map, so let me give you one.
-3. **(Sabrina Ramonov)** I'm going to give you three prompts you can copy into Claude today that will save you an hour this week, and one setting most people never touch.
+1. If you've opened Claude, stared at the empty box and closed it again, you haven't done anything wrong, nobody gave you a map, so let me give you one.
+2. You don't need to be technical to get a lot out of Claude, and in this video I'll show you four real work tasks you can copy today.
+3. I use Claude almost every day to plan this channel and build my website, and I don't code, so let me show you exactly how I'd start.
 
 ---
 
-## Full script (using hook 2, then hook 1 as the promise)
+## Script
 
-[ON-SCREEN TEXT: Claude for complete beginners]
+[SCREEN: 01-title.mp4]
 
-If you've opened Claude, stared at the empty box and closed it again, you haven't done anything wrong, nobody gave you a map, so let me give you one.
+If you've opened Claude, stared at the empty box and closed it again, you haven't done anything wrong. Nobody gave you a map, so let me give you one.
 
-You don't need to be technical to get a lot out of Claude, and in this video I'm going to show you four real work tasks I use it for, step by step, on screen.
-
-[B-ROLL: opening a laptop, the Claude home screen]
-
-[YOUR STORY: when you first started using Claude, and why you ended up using it alongside or instead of ChatGPT.]
-
-Here's what we'll go through. First, a quick tour so you know what you're looking at. Then four tasks: tidying up a messy document, preparing for a difficult conversation, turning notes into a plan, and getting Claude to interview you. And then a couple of settings that make it a lot more useful.
-
-[ON-SCREEN TEXT: Tour / 4 tasks / Settings]
+I use Claude almost every day now. I use it to plan the videos on this channel, to keep my writing sounding like me, and even to help build pages on my website, and I don't code. So in this video I'm going to give you a quick tour, then four real work tasks you can copy today, and then two settings that make it so much more useful. And stay with me until the end, as task four is the one I wish someone had shown me on day one.
 
 ### A quick tour
 
-[SCREEN: Claude home screen with arrows pointing to each part]
+[SCREEN: 02-tour.mp4]
 
-When you open Claude, you'll see the chat box in the middle. On the side you'll see your past chats, and you'll also see Projects.
+When you open Claude, you'll see the chat box in the middle. It works a lot like ChatGPT. You type, it answers.
 
-[ON-SCREEN TEXT: Projects = a folder with a memory]
+Then there's Projects, which is the bit I'd want every beginner to know about. A project is like a folder with a memory. You can put documents in it and write instructions, and every chat you start inside that project already knows all of it. So if you're working on one big thing, like a job application or a report, you don't have to explain it from scratch every time. Free accounts can have up to five projects.
 
-Projects are the bit I'd want every beginner to know about. A project is like a folder that remembers things. You can put documents in it and write instructions, and every chat you start inside that project already knows all of that. So if you're working on one big thing, like a job application or a report, you don't have to explain it from scratch every time.
+You can upload files too, like PDFs, Word documents or your own notes. And in settings, you can tell Claude about yourself once, so you don't have to keep repeating it.
 
-You can also upload files, like a PDF or a Word document, using the paperclip or the plus button. [FACT TO CHECK: current button names and where Projects live in the Claude interface.]
+[SCREEN: 03-privacy.mp4]
 
-A quick privacy note. Please don't paste in anything confidential from work, like patient details, client names or anything your workplace hasn't approved. If your work has its own approved AI tool, use that one for work data.
+One important note before we start. Please don't paste in anything confidential. No patient details, no client names, nothing your workplace hasn't approved. As a GP that's the first thing I think about with any of these tools, and it should be yours too. If your work has its own approved AI tool, use that one for work data.
 
-[ON-SCREEN TEXT: No confidential data unless your work has approved it]
+### Task one, tidying a messy document
 
-### Task 1: Tidying a messy document
-
-[SCREEN: a messy page of notes being uploaded]
+[SCREEN: 04-task1-tidy.mp4]
 
 Let's start with something nearly everyone has. A long, messy document that needs to be clearer.
 
-[SCREEN: prompt typed out]
+Upload it and type this. "Please rewrite this so it's clear for someone reading it for the first time. Keep all the important facts, cut the repetition, and use short headings. Before you start, tell me who you think the reader is, and check with me."
 
-I'll upload it and type, "Please rewrite this so it's clear for someone reading it for the first time. Keep all the important facts, cut the repetition, and use short headings. Before you start, tell me who you think the reader is, and check with me."
+That last line is something I add to nearly everything now. It makes Claude stop and confirm what it's aiming for, and it saves me from getting a version I have to redo. And here's a tip from me. If the reader it describes isn't right, correct it there and then. It takes ten seconds and the result is so much better.
 
-[ON-SCREEN TEXT: "Before you start, check with me"]
+### Task two, rehearsing a difficult conversation
 
-That last line is something I add to nearly everything now. It makes Claude pause and confirm what it's aiming for, and nine times out of ten it saves me from a version I'd have had to redo.
-
-[SCREEN: Claude's reply and the rewritten version]
-
-[YOUR STORY: a real document you've tidied this way, and how long it would normally have taken you.]
-
-### Task 2: Preparing for a difficult conversation
-
-[B-ROLL: sitting back with a coffee, looking thoughtful]
+[SCREEN: 05-task2-roleplay.mp4]
 
 This one surprised me. Claude is really good at helping you rehearse something you're dreading.
 
-[SCREEN: prompt typed out]
+Type something like this. "I need to tell my manager I want to reduce my hours. Play my manager, who is supportive but worried about cover. Ask me one question at a time and push back where a real manager would."
 
-I'll type, "I need to tell my manager I want to reduce my hours. Can you play my manager, who is supportive but worried about cover? Ask me one question at a time and push back where a real manager would."
+Then just have the conversation. When I was working out how to cut my clinical hours, this is exactly the kind of conversation I'd have loved to practise first.
 
-Then I just have the conversation. Afterwards, I'll ask, "What did I say that worked, and where did I sound unsure?"
+[SCREEN: 06-task2-debrief.mp4]
 
-[ON-SCREEN TEXT: Ask it to play the other person]
+And afterwards, ask it, "What did I say that worked, and where did I sound unsure?" You can use this for a pay conversation, a tricky client, or a family member who doesn't understand why you're changing careers.
 
-You can use this for a pay conversation, a difficult client, or a family member who doesn't get why you're changing careers.
+### Task three, turning notes into a plan
 
-### Task 3: Turning notes into a plan
+[SCREEN: 07-task3-plan.mp4]
 
-[SCREEN: a page of scattered notes]
+Next, most of us have notes from a meeting or a brainstorm and no idea what to do with them.
 
-Next, a lot of us have notes from a meeting or a brainstorm and no idea what to do with them.
+Paste them in and type, "Turn these notes into a simple plan for the next four weeks. For each week, give me no more than three actions, and flag anything that depends on someone else."
 
-[SCREEN: prompt typed out]
+Putting a limit on it makes a huge difference. Without one, it'll happily give you fifteen actions, and you'll feel worse than when you started. I do this every Sunday with my own notes for the channel, and three actions a week is about what I can realistically manage around clinics and the kids.
 
-I'll paste them in and say, "Turn these notes into a simple plan for the next four weeks. For each week, give me no more than three actions, and flag anything that depends on someone else."
+### Task four, letting Claude interview you
 
-[ON-SCREEN TEXT: No more than three actions per week]
+[SCREEN: 08-task4-interview.mp4]
 
-Putting a limit on it, like three actions, makes a huge difference. Without a limit, it'll happily give you fifteen, and you'll feel worse than when you started.
+And this is the one I promised you at the start. Instead of asking Claude for an answer, you ask Claude to ask you questions.
 
-### Task 4: Getting Claude to interview you
+Type, "I want to write a short bio for LinkedIn. Interview me with one question at a time until you have enough to write it. Ask at least eight questions."
 
-[ON-SCREEN TEXT: Let it ask the questions]
+What comes out sounds so much more like you, as it's built from your answers rather than Claude guessing. It's the same idea I used in my video on finding the skills your CV is hiding, and it's on the screen now.
 
-This is my favourite, and it's the one most people never try. Instead of asking Claude for an answer, you ask Claude to ask you questions.
+### Two settings worth changing
 
-[SCREEN: prompt typed out]
+[SCREEN: 09-instructions.mp4]
 
-I'll type, "I want to write a short bio for LinkedIn. Interview me with one question at a time until you have enough to write it. Ask at least eight questions."
+The first is your instructions. In settings, there's a section where you can tell Claude how you'd like it to respond, and it applies to every chat. Mine says something like, "Write in plain, warm British English. Avoid corporate jargon. Keep answers short unless I ask for detail." That one change stopped it sounding like a corporate brochure.
 
-[SCREEN: the back and forth, then the final bio]
+[SCREEN: 10-styles.mp4]
 
-What comes out is so much more like you, since it's built from your answers rather than Claude guessing. I used this when I did my skills video, and I'll link it on screen.
+The second is styles. You can choose formal for polished writing, concise for shorter answers, or explanatory when you're learning something new. You can even make a custom style from a sample of your own writing, which is brilliant if you want things to sound like you.
 
-[ON-SCREEN TEXT: Your CV is hiding half your skills, link above]
+### Mistakes to avoid
 
-### Two settings worth touching
+So quickly, the mistakes I see most. Pasting in confidential information. Accepting the first answer without asking it to check with you. And starting a brand new chat every time, instead of using a project so Claude remembers what you're working on.
 
-[SCREEN: settings page]
-
-The first is your profile or personal preferences. You can tell Claude a bit about you and how you like it to write, so you don't have to say it every time. Mine says things like, "Write in plain, warm British English and avoid corporate jargon." [FACT TO CHECK: current name and location of this setting.]
-
-The second is styles, if your version has them, where you can choose whether replies are more concise or more detailed. [FACT TO CHECK: whether styles still exist and what they're called.]
-
-### Where to start
-
-[B-ROLL: closing the laptop, smiling]
+[SCREEN: 11-try-four.mp4]
 
 If you only try one thing from this video, try task four. Ask Claude to interview you about something you need to write this week, and see how different it feels.
 
-So which of these four would actually save you the most time right now?
+I share new UK-friendly AI roles every Friday in my free newsletter, and the link is down below. I use AI to work differently, explore new opportunities, and build a more flexible life, and this channel shows you how.
 
----
-
-## Title and thumbnail
-
-- **Title:** Claude AI for Complete Beginners: 4 Real Work Tasks (No Coding)
-- **Alt title:** How to Use Claude AI for Work (Beginner's Guide 2026)
-- **Thumbnail text:** CLAUDE, MADE EASY
-
-## Placeholders to fill
-
-- When and why you started using Claude
-- A real document you tidied with it and the time it saved
-
-## Facts to check before recording
-
-- Current names and locations of Projects, file upload, personal preferences and styles in Claude
-- Whether Projects are available on the free plan
-
-## Recording note
-
-This one is mostly screen recording. Record the four tasks for real with your own example documents (nothing confidential), then put the HeyGen avatar on the intro, the section openers and the close.
+So tell me, which of these four tasks would save you the most time this week?

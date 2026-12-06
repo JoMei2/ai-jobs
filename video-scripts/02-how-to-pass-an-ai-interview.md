@@ -1,146 +1,117 @@
-# 02. How to pass an AI interview (for any job, not just Mercor)
+# 02. How to pass an AI interview (for any job)
 
-**Format:** Long-form, roughly 8 to 10 minutes once recorded (about 1,100 to 1,300 spoken words)
-**References used:** Sandeep Swadia (calm teaching, named framework), Ali Abdaal (structure and evidence), Steven Bartlett (honesty about nerves)
-**Search data:** "AI job interview" ~144k/month and up 109%, "AI interview" ~212k/month and up 57%. Most results are pranks and comedy, so a useful, calm video should stand out.
+**Length:** about 8 to 9 minutes with the screen cutaways (around 1,160 spoken words)
+**Screens:** `screens/02-ai-interview/`
+**Title:** How to Pass an AI Job Interview (What It's Actually Scoring You On)
+**Alt title:** AI Interviews Explained: How to Prepare in One Hour
+**Thumbnail:** "IT'S SCORING THIS" with a white card showing a transcript line highlighted in teal, you looking at the card
 
 ---
 
 ## Hook options
 
-1. **(Sandeep)** If the idea of being interviewed by an AI makes your stomach drop a little, that's completely normal, and once you understand what it's actually listening for, it gets a lot less scary.
-2. **(Ali Abdaal)** More and more companies are using AI to do the first round of interviews, and in this video I'll show you what it's scoring you on and how to prepare in about an hour.
-3. **(Steven Bartlett)** The first time I sat in front of an AI interviewer, I talked too fast, I forgot half of what I wanted to say, and I came away thinking I'd blown it.
+1. The first time I did an AI interview, I was talking to a moving dot on a white screen, and I had no idea what it was actually listening for.
+2. More and more companies are using AI for the first round of interviews, and in this video I'll show you what it's scoring you on and how to prepare in about an hour.
+3. If the idea of being interviewed by an AI makes your stomach drop a little, that's completely normal, and once you know what it's looking for it gets a lot less scary.
 
 ---
 
-## Full script (using hook 1)
+## Script
 
-[ON-SCREEN TEXT: How to pass an AI interview]
+[SCREEN: 01-title.mp4]
 
-If the idea of being interviewed by an AI makes your stomach drop a little, that's completely normal, and once you understand what it's actually listening for, it gets a lot less scary.
+The first time I did an AI interview, I was talking to a moving dot on a white screen, and I had no idea what it was actually listening for.
 
-[B-ROLL: someone adjusting a laptop camera, a bit nervous]
+It felt surreal. You're used to reading someone's face, seeing them nod, and adjusting as you go. And suddenly there's nothing to read at all. Since then I've done a few more, including Mercor and the micro1 one with Zara, and I've learned what actually makes a difference.
 
-I've done a few of these now, including the micro1 one with Zara and the Mercor one, and I've also been chatting to people who've had them for ordinary jobs, not just AI work. What I've noticed is that a lot of people are preparing for them the wrong way. They're preparing as if they're talking to a person who'll warm to them, and an AI interviewer works quite differently.
+And it's not only AI training platforms any more. More and more ordinary employers are using AI to run the first round of interviews. So in this video, I'm going to show you what's happening behind the screen, the three things it's scoring you on, a simple method I use to answer any question, and how to prepare in about an hour. And stay with me until the end, as there's one mistake I see almost everyone make, and it's the easiest one to fix.
 
-So in this video I'm going to explain what's going on behind the screen, the three things it seems to be looking for, and a simple way to prepare that I call the CLEAR method. By the end you should feel a lot calmer about your next one.
+### What's actually happening
 
-[ON-SCREEN TEXT: What's happening / What it scores / How to prepare]
+[SCREEN: 02-how-it-works.mp4]
 
-### What's actually going on
+Let me explain this with something we've all done. Think about an exam where the examiner has a marking sheet, and you get a tick every time you hit one of the points on it. An AI interview works a lot like that.
 
-[SCREEN: simple diagram, your voice turns into text, text gets compared against the job criteria]
+You speak, and your answer gets turned into text. Then that text gets compared to what the company said they were looking for in the job. HireVue, one of the biggest names in this area, says its AI scores the transcript only, and doesn't look at your face, your body language or your background.
 
-Let me explain this with an analogy. Imagine you're sitting an exam, and instead of one examiner reading your answer, there's a marking sheet with specific points on it, and you get a tick each time you hit one. An AI interview works a lot like that marking sheet.
-
-What usually happens is your answers get turned into text, and then that text gets compared to what the company said they wanted. So it's mostly looking at what you said, how clearly you said it, and whether you gave real examples.
-
-[FACT TO CHECK: confirm with at least one AI interview provider's public info how answers are assessed, and whether video and tone are scored or just transcript.]
-
-That's actually good news for most professionals, since it means your experience counts for a lot more than charm or confidence on camera.
+That's actually good news for most professionals. It means what you say and the experience behind it count for a lot more than how polished you look on camera.
 
 ### The three things it's looking for
 
-[ON-SCREEN TEXT: 1. Relevance 2. Specific examples 3. Clear structure]
+[SCREEN: 03-three-things.mp4]
 
-The first thing is relevance. Did you actually answer the question that was asked? When we're nervous, we tend to wander, and a human might forgive that, but the marking sheet won't give you points for a great story about something else.
+So what earns the ticks? There are three things.
 
-The second thing is specific examples. If you say "I'm good with people," that's very hard to score. If you say "I trained four new team members last year and wrote the induction guide we still use," that's something it can actually match to the job.
+The first is relevance. Did you answer the question they actually asked? When we're nervous we tend to wander, and a person might forgive that, but a marking sheet won't give you points for a lovely story about something else.
 
-The third thing is a clear structure, which really just means a beginning, a middle and an end, so whoever reads the transcript later can follow you easily.
+The second is specific examples. Real situations, real numbers and real outcomes.
 
-[YOUR STORY: the moment in one of your AI interviews where you realised you'd wandered off the question, or gave an answer that was too vague.]
+The third is a clear structure, which really just means a beginning, a middle and an end, so the transcript is easy to follow.
+
+[SCREEN: 04-vague-vs-specific.mp4]
+
+Here's what I mean about examples. If you say "I'm good with people," there's nothing there to score. But if you say "I trained four new starters and wrote the induction guide we still use," that's something it can match straight to the job. Same skill, completely different score.
 
 ### The CLEAR method
 
-[ON-SCREEN TEXT: The CLEAR method]
+[SCREEN: 05-clear.mp4]
 
-So here's the simple way I prepare now. I call it CLEAR, and it works for pretty much any question they throw at you.
+So here's the simple way I answer now. I call it the CLEAR method, and it works for pretty much any question.
 
-[ON-SCREEN TEXT: C = Context]
+C is for context. One or two sentences on where you were and what was going on.
 
-C is for context. Start with one or two sentences on where you were and what was going on, so the listener knows the setting.
+L is for load. That's the problem or the challenge you had to deal with.
 
-[ON-SCREEN TEXT: L = Load]
+E is for effort, which is what you personally did. A lot of us say "we" here, especially if you've worked in a team for years like I have. Say "I", so it's clear which part was yours.
 
-L is for load, which is the problem or the challenge you had to deal with. This is the bit that shows the stakes.
+A is for answer, which is the result. If there's a number, use it.
 
-[ON-SCREEN TEXT: E = Effort]
+And R is for relevance. That's one sentence tying it back to the role you're applying for. This is the bit almost everyone forgets, and it's the mistake I promised you at the start. Say the link out loud, rather than hoping it gets worked out for you.
 
-E is for effort, which is what you personally did. A lot of us say "we" here, and I'd really encourage you to say "I" so it's clear which part was yours.
-
-[ON-SCREEN TEXT: A = Answer]
-
-A is for answer, which is the result. If there's a number, use it, and if there isn't, describe what changed.
-
-[ON-SCREEN TEXT: R = Relevance]
-
-And R is for relevance, which is one sentence tying it back to the role you're applying for. This is the bit most people forget, and it's often the bit that gets you the tick.
-
-If you've heard of the STAR method, this is very similar, I've just added that last step, since an AI marking sheet seems to reward you for making the link out loud rather than hoping it works it out.
+If you've heard of the STAR method, this is very similar. I've just added that last step, as a marking sheet rewards you for making the connection yourself.
 
 ### How to prepare in about an hour
 
-[B-ROLL: notebook, laptop, a phone propped up to record]
+[SCREEN: 06-practice-prompt.mp4]
 
-Here's what I'd do the evening before.
+Here's what I do the evening before. First, I paste the job description into ChatGPT or Claude and type this. "Here is a job description. List the five most important skills for this role, then give me eight interview questions that test those skills. Ask me them one at a time and wait for my answer."
 
-First, I'd paste the job description into ChatGPT or Claude and ask it to list the five skills or qualities it thinks the role is really looking for. Then I'd ask it to write me eight questions an interviewer might ask about those.
+That last line is the important bit. It turns the AI into a practice interviewer, instead of just giving you a list to read.
 
-[SCREEN: example prompt typed out]
+Second, I answer each question out loud, using CLEAR, and I record myself on my phone. I know it feels awkward. But you'll hear straight away where you rambled, and I promise you'll hear it.
 
-The prompt I use is something like, "Here is a job description. Please list the five most important skills for this role, then give me eight interview questions that would test those skills. Ask me them one at a time and wait for my answer."
+[SCREEN: 07-feedback-prompt.mp4]
 
-[ON-SCREEN TEXT: Ask me them one at a time and wait for my answer]
+Third, after each answer, I ask the AI to score me. "Score my answer out of ten for how well it shows those five skills, and tell me which example would make it stronger." And it'll tell you things like "clear context, but the result is missing," which is exactly the kind of feedback a real person rarely gives you.
 
-That last line is really useful, since it turns the AI into a practice interviewer instead of just giving you a list.
+And here's a tip from me. Before any real interview, have three stories ready from your work. One where you spotted a mistake, one where you explained something complicated simply, and one where you made a judgement call. Those three cover a surprising number of questions.
 
-Second, I'd answer each question out loud, using CLEAR, and record myself on my phone. It feels awkward, I know, but you'll hear straight away where you rambled.
+### On the day
 
-Third, I'd ask the AI to give feedback on each answer against those five skills. You can say, "Score my answer out of ten for how well it shows these skills, and tell me what example would make it stronger."
+[SCREEN: 08-on-the-day.mp4]
 
-[YOUR STORY: what happened the first time you practised like this, anything you changed after hearing yourself back.]
+On the day, find a quiet room with a plain background and some light in front of you. Use headphones with a mic if you have them, as clean audio means a cleaner transcript.
 
-### A few practical bits on the day
+Take a breath before each answer. A three second pause sounds far better than rushing in. If you get a question you weren't expecting, it's completely fine to say "let me think of the best example for that," and then use CLEAR.
 
-[ON-SCREEN TEXT: On the day]
+And please don't try to read a script off your screen. It tends to sound flat, and you'll lose your place the moment the question is slightly different from what you expected.
 
-Find a quiet room with a plain background and decent light from the front. Use headphones with a mic if you can, since clear audio helps the transcript.
+### Mistakes to avoid
 
-Take a breath before each answer. Most AI interviews give you a moment, and a three second pause sounds far better than rushing in.
+[SCREEN: 09-mistakes.mp4]
 
-If you get a question you weren't expecting, it's completely fine to say, "Let me think about the best example for that," and then use CLEAR.
-
-And please don't try to read a script off the screen. It tends to sound flat, and some platforms flag it. [FACT TO CHECK: whether major AI interview tools say they detect reading or eye movement.]
+So the mistakes to avoid. Number one, skipping the practice interview if there is one. Mercor has a free one that doesn't affect anything, so use it. Number two, talking for three minutes on one answer. Aim for about a minute, then stop. Number three, saying "we" for everything. And number four, forgetting to link your answer back to the role.
 
 ### What I'm still unsure about
 
-I'll be honest, I don't love that so many first interviews are going this way, and I think there are real questions about fairness that haven't been answered yet. People with accents, people who are neurodivergent, people who freeze on camera, I don't think the tools are perfect for any of us.
+I want to be honest here. I don't love that so many first interviews are going this way, and I think there are real questions about fairness that haven't been answered yet. People with strong accents, people who are neurodivergent, people who freeze on camera. As someone who grew up between languages in Barcelona, I think about the accent one a lot. I don't think the tools are perfect for any of us yet.
 
-But while it's happening, I'd rather you went in prepared than went in hoping for the best.
+But while it's happening, I'd much rather you went in prepared than went in hoping for the best.
 
-[ON-SCREEN TEXT: Context, Load, Effort, Answer, Relevance]
+[SCREEN: 10-recap.mp4]
 
 So that's CLEAR. Context, load, effort, answer, relevance.
 
-Have you had an AI interview yet, and what was the question that caught you out?
+I share new UK-friendly AI roles every Friday in my free newsletter, so you'll have somewhere to practise it, and the link is down below. I use AI to work differently, explore new opportunities, and build a more flexible life, and this channel shows you how.
 
----
-
-## Title and thumbnail
-
-- **Title:** How to Pass an AI Job Interview (What It's Actually Scoring You On)
-- **Alt title:** AI Interviews Explained: How to Prepare in One Hour
-- **Thumbnail text:** IT'S SCORING THIS
-
-## Placeholders to fill
-
-- A moment in one of your AI interviews where you wandered off the question or gave a vague answer
-- What happened the first time you practised with AI and recorded yourself
-
-## Facts to check before recording
-
-- How major AI interview tools assess answers (transcript only, or tone and video too)
-- Whether they claim to detect reading from a script
-- Optional: a stat on how many employers now use AI for first-round screening, if you want a number in the intro (only use one from a named source)
+So tell me, have you had an AI interview yet, and what was the question that caught you out?
