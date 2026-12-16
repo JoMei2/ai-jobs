@@ -9,6 +9,11 @@ Links
 - Jobs page (email gate, grows newsletter, referral links inside, all labelled): https://jomei2.github.io/ai-jobs/health.html
 - Mercor referral: https://t.mercor.com/v6gSN
 - micro1 referral: https://refer.micro1.ai/referral/jobs?referralCode=1aee4be8-0dc1-4ed8-bb2d-1e1f970dd66d&utm_source=referral&utm_medium=share&utm_campaign=job_referral
+- Outlier referral: https://app.outlier.ai/expert/referrals/link/U-1Z6KjNmMammFfKA4OPzFQJoG4
+- Alignerr referral: https://app.alignerr.com/signin?referral-code=3ae561a7-e5c1-4591-95aa-10b2191cdfaf&program=b7f918c0-4ef7-11f1-9dec-3d76718b1a77&referralJobId=f4b9a0e2-e6c2-4388-b01d-b7655b313d9b
+- Ask Ethos referral: https://agent.askethos.com/refer/r8wvrkju589r
+- Newsletter: https://lifeandshift.beehiiv.com  |  YouTube: https://www.youtube.com/@lifeandshift
+- When adding a new affiliate link, add it to every scheduled video post's link list (Facebook + TikTok + YouTube), with the referral note kept.
 
 Facts you may use (from her 16 Nov 2026 health list; always say pay is "advertised" and changes):
 - 20 health roles that week, 10 open to UK applicants
